@@ -1,0 +1,30 @@
+# --- окружение ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- сборка ---
+build/
+dist/
+*.spec.bak
+
+# --- рабочие данные: исходные и готовые ролики в репозиторий не идут ---
+blotwitch/
+blotwitch_kronavps/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+
+# --- логи и отчёты ---
+logs/
+*.log
+vpnpromo_report_*.csv
+
+# --- система ---
+.DS_Store
+Thumbs.db

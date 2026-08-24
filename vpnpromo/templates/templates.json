@@ -1,0 +1,350 @@
+[
+  {
+    "id": "vpn_speed",
+    "name": "Скорость",
+    "headline": [
+      "Скорость без лимитов",
+      "Смотри без буферизации",
+      "Максимальная скорость 24/7",
+      "Стриминг в 4K без тормозов"
+    ],
+    "subline": [
+      "{domain} · промокод {promo}",
+      "{domain} · от {price}",
+      "{domain} · {servers} серверов"
+    ],
+    "cta": [
+      "Подключить →",
+      "Попробовать →"
+    ],
+    "icon": {
+      "type": "bolt",
+      "anim": [
+        "bolt_flash",
+        "pulse"
+      ]
+    },
+    "palettes": [
+      {
+        "from": "#7537E0",
+        "to": "#06ACC9",
+        "text": "#FFFFFF",
+        "accent": "#A5F3FC"
+      },
+      {
+        "from": "#BD7C0E",
+        "to": "#B83739",
+        "text": "#FFFFFF",
+        "accent": "#FDE68A"
+      },
+      {
+        "from": "#1F51BC",
+        "to": "#1DA8BF",
+        "text": "#FFFFFF",
+        "accent": "#BAE6FD"
+      }
+    ],
+    "fonts": [
+      "Inter.ttf",
+      "Montserrat.ttf"
+    ],
+    "anim_in": [
+      "slide_up",
+      "pop",
+      "unfold"
+    ],
+    "anim_out": [
+      "fade_down",
+      "reverse"
+    ],
+    "position": [
+      "bottom",
+      "top"
+    ],
+    "effects": {
+      "shine": true,
+      "glow": true,
+      "float": true,
+      "underline": true
+    }
+  },
+  {
+    "id": "vpn_shield",
+    "name": "Защита",
+    "headline": [
+      "Твой трафик под защитой",
+      "Шифрование трафика",
+      "Защита в открытых Wi-Fi",
+      "Безопасное подключение"
+    ],
+    "subline": [
+      "{domain} · без логов",
+      "{domain} · промокод {promo}",
+      "{brand} · {tg}"
+    ],
+    "cta": [
+      "Защитить →",
+      "Включить →"
+    ],
+    "icon": {
+      "type": "shield_check",
+      "anim": [
+        "shield_scan",
+        "pulse"
+      ]
+    },
+    "palettes": [
+      {
+        "from": "#0FA574",
+        "to": "#2259D2",
+        "text": "#FFFFFF",
+        "accent": "#A7F3D0"
+      },
+      {
+        "from": "#067B59",
+        "to": "#0D87BF",
+        "text": "#FFFFFF",
+        "accent": "#BBF7D0"
+      },
+      {
+        "from": "#134E4A",
+        "to": "#0891B2",
+        "text": "#FFFFFF",
+        "accent": "#99F6E4"
+      }
+    ],
+    "fonts": [
+      "Inter.ttf",
+      "Manrope.ttf"
+    ],
+    "anim_in": [
+      "slide_up",
+      "blur_in",
+      "slide_side"
+    ],
+    "anim_out": [
+      "reverse",
+      "fade_down"
+    ],
+    "position": [
+      "bottom",
+      "top"
+    ],
+    "effects": {
+      "shine": true,
+      "glow": true,
+      "float": true,
+      "underline": true
+    }
+  },
+  {
+    "id": "vpn_access",
+    "name": "Доступ",
+    "headline": [
+      "Открой любой сайт",
+      "Доступ без границ",
+      "{servers} серверов по всему миру",
+      "Интернет без ограничений"
+    ],
+    "subline": [
+      "{domain} · {servers} серверов",
+      "{domain} · промокод {promo}",
+      "{tg} · {domain}"
+    ],
+    "cta": [
+      "Открыть →",
+      "Подключить →"
+    ],
+    "icon": {
+      "type": "globe",
+      "anim": [
+        "spin",
+        "orbit"
+      ]
+    },
+    "palettes": [
+      {
+        "from": "#2563EB",
+        "to": "#4F46E5",
+        "text": "#FFFFFF",
+        "accent": "#BFDBFE"
+      },
+      {
+        "from": "#1D4ED8",
+        "to": "#7C3AED",
+        "text": "#FFFFFF",
+        "accent": "#C7D2FE"
+      },
+      {
+        "from": "#0E90CC",
+        "to": "#575AD2",
+        "text": "#FFFFFF",
+        "accent": "#E0F2FE"
+      }
+    ],
+    "fonts": [
+      "Montserrat.ttf",
+      "Inter.ttf"
+    ],
+    "anim_in": [
+      "unfold",
+      "slide_side",
+      "pop"
+    ],
+    "anim_out": [
+      "reverse",
+      "fade_down"
+    ],
+    "position": [
+      "bottom",
+      "top"
+    ],
+    "effects": {
+      "shine": true,
+      "glow": true,
+      "float": true,
+      "underline": true
+    },
+    "flags": true
+  },
+  {
+    "id": "vpn_promo",
+    "name": "Промокод",
+    "headline": [
+      "Промокод {promo}",
+      "Скидка {discount}",
+      "Первый месяц со скидкой",
+      "Забирай {discount}"
+    ],
+    "subline": [
+      "{domain} · промокод {promo}",
+      "{domain} · {discount}",
+      "{tg} · промокод {promo}"
+    ],
+    "cta": [
+      "Забрать →",
+      "Активировать →"
+    ],
+    "icon": {
+      "type": "key",
+      "anim": [
+        "pulse",
+        "orbit"
+      ]
+    },
+    "palettes": [
+      {
+        "from": "#C95F16",
+        "to": "#BF3D7F",
+        "text": "#FFFFFF",
+        "accent": "#FED7AA"
+      },
+      {
+        "from": "#E1550C",
+        "to": "#D32673",
+        "text": "#FFFFFF",
+        "accent": "#FBCFE8"
+      },
+      {
+        "from": "#BD7C0E",
+        "to": "#A839BB",
+        "text": "#FFFFFF",
+        "accent": "#FEF08A"
+      }
+    ],
+    "fonts": [
+      "Montserrat.ttf",
+      "Manrope.ttf"
+    ],
+    "anim_in": [
+      "pop",
+      "typewriter",
+      "slide_up"
+    ],
+    "anim_out": [
+      "reverse",
+      "fade_down"
+    ],
+    "position": [
+      "bottom",
+      "top"
+    ],
+    "effects": {
+      "shine": true,
+      "glow": true,
+      "float": true,
+      "underline": true
+    },
+    "promo": true
+  },
+  {
+    "id": "vpn_price",
+    "name": "Цена",
+    "headline": [
+      "VPN от {price}",
+      "Дешевле чашки кофе",
+      "Честная цена без подписок-ловушек",
+      "{brand} — от {price}"
+    ],
+    "subline": [
+      "{domain} · от {price}",
+      "{domain} · промокод {promo}",
+      "{brand} · {domain}"
+    ],
+    "cta": [
+      "Оформить →",
+      "Подключить →"
+    ],
+    "icon": {
+      "type": "speed",
+      "anim": [
+        "pulse",
+        "orbit"
+      ]
+    },
+    "palettes": [
+      {
+        "from": "#0F172A",
+        "to": "#14B8A6",
+        "text": "#FFFFFF",
+        "accent": "#5EEAD4"
+      },
+      {
+        "from": "#1E293B",
+        "to": "#06B6D4",
+        "text": "#FFFFFF",
+        "accent": "#67E8F9"
+      },
+      {
+        "from": "#0B1220",
+        "to": "#2AABEE",
+        "text": "#FFFFFF",
+        "accent": "#7DD3FC"
+      }
+    ],
+    "fonts": [
+      "Inter.ttf",
+      "Manrope.ttf"
+    ],
+    "anim_in": [
+      "slide_up",
+      "blur_in",
+      "unfold"
+    ],
+    "anim_out": [
+      "fade_down",
+      "reverse"
+    ],
+    "position": [
+      "bottom",
+      "top"
+    ],
+    "effects": {
+      "shine": true,
+      "glow": true,
+      "float": true,
+      "underline": true
+    },
+    "speed": true
+  }
+]

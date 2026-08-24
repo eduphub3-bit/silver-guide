@@ -1,0 +1,274 @@
+{
+  "brand": {
+    "brand": "MyVPN",
+    "domain": "myvpn.io",
+    "telegram": "@myvpn_bot",
+    "promo": "START30",
+    "discount": "30% на первый месяц",
+    "price": "99 ₽/мес",
+    "link": "https://myvpn.io",
+    "servers": "60+",
+    "countries": [
+      "NL",
+      "DE",
+      "US",
+      "TR"
+    ],
+    "color_from": "#2AABEE",
+    "color_to": "#5B5BF7",
+    "use_brand_colors": false
+  },
+  "ad": {
+    "enabled": true,
+    "template_ids": [],
+    "layout": "auto",
+    "positions": [
+      "bottom"
+    ],
+    "anim_in": [
+      "slide_up",
+      "pop",
+      "blur_in",
+      "unfold",
+      "slide_side",
+      "typewriter"
+    ],
+    "anim_out": [
+      "reverse",
+      "fade_down"
+    ],
+    "shows_min": 1,
+    "shows_max": 3,
+    "hold_min": 3.0,
+    "hold_max": 6.0,
+    "in_dur_min": 0.5,
+    "in_dur_max": 0.9,
+    "out_dur_min": 0.4,
+    "out_dur_max": 0.7,
+    "edge_guard": 1.5,
+    "height_pct_min": 0.09,
+    "height_pct_max": 0.12,
+    "margin_pct": 0.04,
+    "margin_jitter": 0.02,
+    "opacity_min": 0.82,
+    "opacity_max": 0.95,
+    "fonts": [
+      "Inter.ttf",
+      "Montserrat.ttf",
+      "Manrope.ttf"
+    ],
+    "icon": "",
+    "icon_anim": "",
+    "show_promo": true,
+    "show_price": true,
+    "show_cta": true,
+    "show_qr": false,
+    "qr_utm": true,
+    "show_flags": false,
+    "show_speed": false,
+    "promo_pulse": true,
+    "fx_shine": true,
+    "fx_glow": true,
+    "fx_float": true,
+    "fx_underline": true,
+    "headline_override": [],
+    "subline_override": [],
+    "cta_override": "",
+    "fps": 30
+  },
+  "watermark": {
+    "enabled": true,
+    "mode": "text",
+    "text": "{domain}",
+    "image_path": "",
+    "with_icon": true,
+    "icon": "shield",
+    "corner": "bottom_right",
+    "margin_pct": 0.035,
+    "size_pct": 0.035,
+    "opacity": 0.45,
+    "opacity_jitter": 0.05,
+    "font": "Inter.ttf",
+    "color": "#FFFFFF",
+    "shadow": true,
+    "fade_in": 1.5,
+    "roam": false,
+    "roam_interval": 12.0,
+    "roam_fade": 0.4
+  },
+  "unique": {
+    "zoom": {
+      "enabled": true,
+      "min": 1.0,
+      "max": 1.03
+    },
+    "shift": {
+      "enabled": true,
+      "min": -0.005,
+      "max": 0.005
+    },
+    "rotate": {
+      "enabled": true,
+      "min": -0.4,
+      "max": 0.4
+    },
+    "brightness": {
+      "enabled": true,
+      "min": -0.03,
+      "max": 0.03
+    },
+    "contrast": {
+      "enabled": true,
+      "min": 0.97,
+      "max": 1.03
+    },
+    "saturation": {
+      "enabled": true,
+      "min": 0.96,
+      "max": 1.05
+    },
+    "gamma": {
+      "enabled": true,
+      "min": 0.98,
+      "max": 1.02
+    },
+    "hue": {
+      "enabled": true,
+      "min": -3.0,
+      "max": 3.0
+    },
+    "noise": {
+      "enabled": true,
+      "min": 2,
+      "max": 7
+    },
+    "sharpen": {
+      "enabled": true,
+      "min": 0.2,
+      "max": 0.45
+    },
+    "trim_start": {
+      "enabled": true,
+      "min": 0.0,
+      "max": 0.4
+    },
+    "trim_end": {
+      "enabled": true,
+      "min": 0.0,
+      "max": 0.4
+    },
+    "crf_jitter": {
+      "enabled": true,
+      "min": -2,
+      "max": 2
+    },
+    "hflip": false,
+    "randomize_ad": true,
+    "meta": {
+      "enabled": true,
+      "strip_source": true,
+      "write_device": true,
+      "write_datetime": true,
+      "date_from": "2024-01-01",
+      "date_to": "2025-12-31",
+      "write_location": false,
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "radius_km": 25.0,
+      "shuffle_tags": true,
+      "randomize_handler": true,
+      "strip_encoder": true,
+      "devices": [
+        {
+          "platform": "apple",
+          "make": "Apple",
+          "model": "iPhone 15 Pro",
+          "manufacturer": "Apple",
+          "os": "17.5.1",
+          "software": "17.5.1"
+        },
+        {
+          "platform": "apple",
+          "make": "Apple",
+          "model": "iPhone 14",
+          "manufacturer": "Apple",
+          "os": "16.7.8",
+          "software": "16.7.8"
+        },
+        {
+          "platform": "apple",
+          "make": "Apple",
+          "model": "iPhone 13",
+          "manufacturer": "Apple",
+          "os": "16.6",
+          "software": "16.6"
+        },
+        {
+          "platform": "android",
+          "make": "samsung",
+          "model": "SM-S911B",
+          "manufacturer": "samsung",
+          "os": "14",
+          "software": "S911BXXU3BWKA"
+        },
+        {
+          "platform": "android",
+          "make": "Xiaomi",
+          "model": "2211133G",
+          "manufacturer": "Xiaomi",
+          "os": "14",
+          "software": "MIUI-V14.0.5"
+        },
+        {
+          "platform": "android",
+          "make": "Google",
+          "model": "Pixel 8",
+          "manufacturer": "Google",
+          "os": "14",
+          "software": "UD1A.230803.041"
+        }
+      ],
+      "titles": [
+        "video",
+        "clip",
+        "movie",
+        "IMG",
+        "VID",
+        "rec",
+        "media",
+        "shot"
+      ],
+      "artists": [
+        "",
+        "user",
+        "camera",
+        "mobile",
+        "editor"
+      ],
+      "comments": [
+        "",
+        "shared",
+        "edited",
+        "camera roll",
+        "saved"
+      ]
+    },
+    "seed": 0
+  },
+  "output": {
+    "out_dir": "",
+    "name_template": "{name}_vpn_{n}",
+    "no_overwrite": true,
+    "copies": 1,
+    "crf": 21,
+    "preset": "veryfast",
+    "hwaccel": false,
+    "hwaccel_encoder": "auto",
+    "workers": 4,
+    "audio_bitrate": "160k",
+    "write_csv": true,
+    "ffmpeg_path": "",
+    "ffprobe_path": "",
+    "container": "mp4"
+  }
+}

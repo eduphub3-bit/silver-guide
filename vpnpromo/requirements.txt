@@ -1,0 +1,8 @@
+# VPN Promo Studio — зависимости
+PySide6>=6.7,<7
+Pillow>=10.0
+numpy>=1.24
+qrcode>=7.4
+
+# Только для сборки исполняемого файла:
+#   pip install pyinstaller
